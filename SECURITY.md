@@ -3,8 +3,8 @@
 **TL;DR:** Keep Executor tokens outside the repository and protect OpenCode's plugin storage. Native skill permissions gate disclosure to the model; they do not prevent prior bundle retrieval or caching.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6cc4c67+dirty`) · Doc revision **2** · Updated 2026-10-11
-> Latest change: Verified privacy fixes, cache recovery, and sanitized diagnostics
+> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **3** · Updated 2026-12-14
+> Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 
 ## Credentials and transport
@@ -59,7 +59,7 @@ Treat remote skills as instructions from their publisher, not as security policy
 
 SkillBridge is an OpenCode V2 plugin, not a T3 Code frontend plugin. It does not change OpenCode or Executor permissions. The declared SDK peer range is not a tested version or platform matrix.
 
-Disposable-copy build and 29 fixture tests pass. Historical T3 Code smoke evidence
+Disposable-copy build and 30 fixture tests pass. Historical T3 Code smoke evidence
 predates the rename and is not a guarantee for a new installation. See
 [docs/security-audit.md](docs/security-audit.md),
 [docs/verification.md](docs/verification.md), and [CHANGELOG.md](CHANGELOG.md).

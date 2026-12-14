@@ -1,60 +1,60 @@
 {
   "docs": {
     "AUDIT.md": {
-      "commit": "4fd8f3e+dirty",
+      "commit": "6ed2a6a",
       "content_hash": "b1f3692e534f1aff",
       "last_note": "Git distribution and clean-copy verification documented",
       "product_version": "0.1.0",
       "revision": 1,
-      "updated": "2026-10-11"
+      "updated": "2026-12-14"
     },
     "README.md": {
-      "commit": "6cc4c67+dirty",
-      "content_hash": "2b9dd7e8ee9bdc73",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "commit": "6ed2a6a",
+      "content_hash": "4663eda79b5185cb",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
-      "revision": 2,
-      "updated": "2026-10-11"
+      "revision": 3,
+      "updated": "2026-12-14"
     },
     "SECURITY.md": {
-      "commit": "6cc4c67+dirty",
-      "content_hash": "84580ffbad08ff9f",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "commit": "6ed2a6a",
+      "content_hash": "215b90f9788a077b",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
-      "revision": 2,
-      "updated": "2026-10-11"
+      "revision": 3,
+      "updated": "2026-12-14"
     },
     "docs/implementation.md": {
-      "commit": "6cc4c67+dirty",
-      "content_hash": "5070c54f4b7f39e4",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "commit": "6ed2a6a",
+      "content_hash": "29c1479d3a6e588c",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
-      "revision": 2,
-      "updated": "2026-10-11"
+      "revision": 3,
+      "updated": "2026-12-14"
     },
     "docs/security-audit.md": {
-      "commit": "6cc4c67+dirty",
-      "content_hash": "061e060a78391f63",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "commit": "6ed2a6a",
+      "content_hash": "21e51a0df48b01c7",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
-      "revision": 2,
-      "updated": "2026-10-11"
+      "revision": 3,
+      "updated": "2026-12-14"
     },
     "docs/usability.md": {
-      "commit": "6cc4c67+dirty",
+      "commit": "6ed2a6a",
       "content_hash": "3d23ce8f8d8c7dde",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
       "revision": 2,
-      "updated": "2026-10-11"
+      "updated": "2026-12-14"
     },
     "docs/verification.md": {
-      "commit": "6cc4c67+dirty",
-      "content_hash": "4d73448dd6fe3fee",
-      "last_note": "Verified privacy fixes, cache recovery, and sanitized diagnostics",
+      "commit": "6ed2a6a",
+      "content_hash": "2d6bf68bc21eafa2",
+      "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
-      "revision": 2,
-      "updated": "2026-10-11"
+      "revision": 3,
+      "updated": "2026-12-14"
     }
   },
   "schema": 1

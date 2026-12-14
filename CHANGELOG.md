@@ -15,6 +15,7 @@ All notable changes are documented here. This project follows Keep a Changelog.
 
 - Renamed the package, plugin ID, repository folder, and virtual skill root to SkillBridge.
 - Kept `executor-org-*`, `executor-user-*`, `executor_skill_load`, and `executor_skill_file` names stable.
+- Updated the pinned development `@opencode/plugin` SDK to `2.5.1` (`#3`) while keeping the `>=2.0.17 <3` peer range.
 
 ### Security
 
@@ -22,7 +23,8 @@ All notable changes are documented here. This project follows Keep a Changelog.
 - Credential-file validation and reading use the same opened file handle.
 - Remote parsing, schema, integrity, and transport failures use fixed diagnostic messages without response bodies or private filenames.
 - Stale bundle keys are reconciled against the active catalog so failed cleanup is recovered after restart.
-- Refreshed the security record and user guides from verified privacy regression checks (`6cc4c67`).
+- Pinned patched `undici` override ranges (`^8.12.2` and `node-gyp` `^6.29.1`) and updated indirect `cross-spawn` to `7.1.2` (`#2`, `#3`).
+- Added regression coverage for extended v2.5 `execute.before` hook redaction and retry hydration, and refreshed verification records.
 
 ### Fixed
 

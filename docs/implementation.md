@@ -3,8 +3,8 @@
 **TL;DR:** SkillBridge registers Executor skills through the public OpenCode V2 plugin API. `src/index.ts` manages registration, polling, credentials, and cache state; `src/catalog.ts` validates API data and bundle integrity.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6cc4c67+dirty`) · Doc revision **2** · Updated 2026-10-11
-> Latest change: Verified privacy fixes, cache recovery, and sanitized diagnostics
+> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **3** · Updated 2026-12-14
+> Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 
 ## Architecture
@@ -104,11 +104,11 @@ npm run build
 npm run test:entrypoint
 ```
 
-Disposable-copy install, typecheck, all 29 fixture tests, build, entrypoint, and
+Disposable-copy install, typecheck, all 30 fixture tests, build, entrypoint, and
 package dry-run checks pass. Fixture tests are not a stock-host integration test.
 Historical live-host evidence predates the rename; see [verification scope](verification.md).
 
-The declared SDK peer range is `>=2.0.17 <3`; development uses `2.0.17`. Do not interpret that range as a tested compatibility matrix.
+The declared SDK peer range is `>=2.0.17 <3`; development uses `2.5.1`. Do not interpret that range as a tested compatibility matrix.
 
 ## Extend the plugin
 
