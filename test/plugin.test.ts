@@ -388,6 +388,7 @@ test("native skill hook hydrates before host execution; local skills are untouch
 test("native skill hook with extended v2.5 event shape redacts remote failures and hydrates on retry", async () => {
   const sentinel = "SYNTHETIC_HOOK_SECRET_BODY"
   const host = harness()
+  type ExecuteBeforeEvent = Parameters<Parameters<typeof host.ctx.tool.hook<"execute.before">>[1]>[0]
   let failBundle = true
   globalThis.fetch = (async (url: string) => {
     if (url.endsWith("/api/skills")) return new Response(JSON.stringify([bundle()]))
@@ -395,7 +396,16 @@ test("native skill hook with extended v2.5 event shape redacts remote failures a
     return new Response(JSON.stringify(bundle()))
   }) as typeof fetch
   await setup(host)
-  const extendedEvent = {tool: "skill", input: {id: "executor-org-demo"}, info: {id: "skill"}, codemode: true}
+  const extendedEvent = {
+    tool: "skill",
+    info: host.tools.get("skill")!,
+    codemode: true,
+    sessionID: "session-synthetic" as ExecuteBeforeEvent["sessionID"],
+    agent: "agent-synthetic" as ExecuteBeforeEvent["agent"],
+    messageID: "message-synthetic" as ExecuteBeforeEvent["messageID"],
+    id: "call-synthetic" as ExecuteBeforeEvent["id"],
+    input: {id: "executor-org-demo"},
+  } satisfies ExecuteBeforeEvent
   let caught: unknown
   try { await host.hooks["execute.before"](extendedEvent) } catch (error) { caught = error }
   expect(caught).toBeInstanceOf(Error)
