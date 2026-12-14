@@ -3,7 +3,7 @@
 **TL;DR:** Build a Git checkout and load its absolute directory in your OpenCode V2 backend configuration. Select a qualified Executor skill, then use the file tool for its remote references.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **2** · Updated 2026-12-14
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **2** · Updated 2026-12-14
 > Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 

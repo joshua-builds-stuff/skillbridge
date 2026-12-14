@@ -1,7 +1,7 @@
 {
   "docs": {
     "AUDIT.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "b1f3692e534f1aff",
       "last_note": "Git distribution and clean-copy verification documented",
       "product_version": "0.1.0",
@@ -9,7 +9,7 @@
       "updated": "2026-12-14"
     },
     "README.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "4663eda79b5185cb",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
@@ -17,7 +17,7 @@
       "updated": "2026-12-14"
     },
     "SECURITY.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "215b90f9788a077b",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
@@ -25,7 +25,7 @@
       "updated": "2026-12-14"
     },
     "docs/implementation.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "29c1479d3a6e588c",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
@@ -33,7 +33,7 @@
       "updated": "2026-12-14"
     },
     "docs/security-audit.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "21e51a0df48b01c7",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
@@ -41,7 +41,7 @@
       "updated": "2026-12-14"
     },
     "docs/usability.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "3d23ce8f8d8c7dde",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",
@@ -49,7 +49,7 @@
       "updated": "2026-12-14"
     },
     "docs/verification.md": {
-      "commit": "6ed2a6a",
+      "commit": "dd58a45",
       "content_hash": "2d6bf68bc21eafa2",
       "last_note": "Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction",
       "product_version": "0.1.0",

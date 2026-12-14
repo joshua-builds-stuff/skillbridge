@@ -3,7 +3,7 @@
 **TL;DR:** SkillBridge is an OpenCode V2 plugin that lists Executor skills and loads their instructions on demand. Clone this repository, build it, and configure the OpenCode backend to load the absolute local plugin directory. Distribution is through Git, not npm.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **3** · Updated 2026-12-14
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **3** · Updated 2026-12-14
 > Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 

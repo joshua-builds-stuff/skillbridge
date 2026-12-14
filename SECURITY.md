@@ -3,7 +3,7 @@
 **TL;DR:** Keep Executor tokens outside the repository and protect OpenCode's plugin storage. Native skill permissions gate disclosure to the model; they do not prevent prior bundle retrieval or caching.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **3** · Updated 2026-12-14
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **3** · Updated 2026-12-14
 > Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 

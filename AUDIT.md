@@ -3,7 +3,7 @@
 **TL;DR:** These are historical review notes. Use the current guides and verification record for the renamed package.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6ed2a6a`) · Doc revision **1** · Updated 2026-12-14
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **1** · Updated 2026-12-14
 > Latest change: Git distribution and clean-copy verification documented
 <!-- /wtfm:revision -->
 
