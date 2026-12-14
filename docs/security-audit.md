@@ -3,13 +3,13 @@
 **TL;DR:** Current static secret, workflow, and lockfile checks report no findings.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6cc4c67+dirty`) · Doc revision **2** · Updated 2026-10-11
-> Latest change: Verified privacy fixes, cache recovery, and sanitized diagnostics
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **3** · Updated 2026-12-14
+> Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 
-See [verification.md](verification.md) for the 29-test verification scope and limits.
+See [verification.md](verification.md) for the 30-test verification scope and limits.
 
-Documents **v0.1.0** · Collected 2026-10-11
+Documents **v0.1.0** · Collected 2026-12-14
 
 > This page lists what automated checks observed. It is not a penetration test or a guarantee. Secret values are never shown.
 

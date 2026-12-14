@@ -385,6 +385,40 @@ test("native skill hook hydrates before host execution; local skills are untouch
   expect(host.skills.get("executor-org-demo")?.content).toContain("Read the demo instructions")
 })
 
+test("native skill hook with extended v2.5 event shape redacts remote failures and hydrates on retry", async () => {
+  const sentinel = "SYNTHETIC_HOOK_SECRET_BODY"
+  const host = harness()
+  type ExecuteBeforeEvent = Parameters<Parameters<typeof host.ctx.tool.hook<"execute.before">>[1]>[0]
+  let failBundle = true
+  globalThis.fetch = (async (url: string) => {
+    if (url.endsWith("/api/skills")) return new Response(JSON.stringify([bundle()]))
+    if (failBundle) return new Response(sentinel, {status: 502})
+    return new Response(JSON.stringify(bundle()))
+  }) as typeof fetch
+  await setup(host)
+  const extendedEvent = {
+    tool: "skill",
+    info: host.tools.get("skill")!,
+    codemode: true,
+    sessionID: "session-synthetic" as ExecuteBeforeEvent["sessionID"],
+    agent: "agent-synthetic" as ExecuteBeforeEvent["agent"],
+    messageID: "message-synthetic" as ExecuteBeforeEvent["messageID"],
+    id: "call-synthetic" as ExecuteBeforeEvent["id"],
+    input: {id: "executor-org-demo"},
+  } satisfies ExecuteBeforeEvent
+  let caught: unknown
+  try { await host.hooks["execute.before"](extendedEvent) } catch (error) { caught = error }
+  expect(caught).toBeInstanceOf(Error)
+  const error = caught as Error
+  expect(error.message).toBe("Executor Skills API returned HTTP 502")
+  expect(error).not.toHaveProperty("cause")
+  expect(String(error)).not.toContain(sentinel)
+  expect(error.stack).not.toContain(sentinel)
+  failBundle = false
+  await host.hooks["execute.before"](extendedEvent)
+  expect(host.skills.get("executor-org-demo")?.content).toContain("Read the demo instructions")
+})
+
 test("deduplicates concurrent and repeated on-demand hydration", async () => {
   const host = harness()
   let requests = 0

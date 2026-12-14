@@ -3,8 +3,8 @@
 **TL;DR:** SkillBridge is an OpenCode V2 plugin that lists Executor skills and loads their instructions on demand. Clone this repository, build it, and configure the OpenCode backend to load the absolute local plugin directory. Distribution is through Git, not npm.
 
 <!-- wtfm:revision -->
-> Documents **v0.1.0** (`6cc4c67+dirty`) · Doc revision **2** · Updated 2026-10-11
-> Latest change: Verified privacy fixes, cache recovery, and sanitized diagnostics
+> Documents **v0.1.0** (`dd58a45`) · Doc revision **3** · Updated 2026-12-14
+> Latest change: Verified SDK 2.5.1 compatibility, dependency updates, and hook redaction
 <!-- /wtfm:revision -->
 
 ```mermaid
@@ -132,7 +132,7 @@ V2 backend before switching a production client.
 
 ## Development and verification
 
-The disposable-copy verification passes install, typecheck, all 29 tests, build,
+The disposable-copy verification passes install, typecheck, all 30 tests, build,
 entrypoint loading, and package dry-run checks. Tests use a simulated host, not a
 stock OpenCode integration test. See the [verification record](docs/verification.md).
 
@@ -143,10 +143,10 @@ npm run build
 npm run test:entrypoint
 ```
 
-`npm test` runs `bun test test`. The declared SDK peer range is `@opencode/plugin >=2.0.17 <3`; the development dependency is pinned to `2.0.17`. That declaration is not evidence that every version or platform works.
+`npm test` runs `bun test test`. The declared SDK peer range is `@opencode/plugin >=2.0.17 <3`; the development dependency is pinned to `2.5.1`. That declaration is not evidence that every version or platform works.
 
-The local checks used Node.js 22 and Bun 1.4.2. The GitHub workflow uses the same
-runtime versions and does not require Executor credentials.
+The local verification used Node.js 24 and Bun 1.4.4; the GitHub workflow runs on
+Node.js 22 and Bun 1.4.2 without Executor credentials.
 
 A historical T3 Code smoke test, **before the SkillBridge rename**, activated the plugin, listed 401 skills, and hydrated one selected skill. It is not a guarantee for the renamed plugin, a new installation, or the current catalog. See the [audit record](docs/security-audit.md) for verification scope.
 
