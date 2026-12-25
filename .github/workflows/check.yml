@@ -20,9 +20,12 @@ jobs:
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
           bun-version: '1.4.2'
-      - run: npm ci --ignore-scripts
-      - run: npm run typecheck
-      - run: npm test
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      # `npm run build` runs the same `tsc -p tsconfig.json` type-check as
+      # `npm run typecheck` (and fails on any type error), so CI runs it once.
       - run: npm run build
+      - run: npm test
       - run: npm run test:entrypoint
-      - run: npm pack --dry-run
+      # The steps above already ran everything `prepack` does; skip the second
+      # copy here. Local `npm pack` / `npm publish` still run `prepack` in full.
+      - run: npm pack --dry-run --ignore-scripts
