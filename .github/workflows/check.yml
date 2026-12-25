@@ -2,7 +2,14 @@ name: Check
 
 on:
   push:
+    branches: [main]
   pull_request:
+
+# One run per ref: a new push to a PR supersedes (cancels) its in-flight run.
+# Runs on main are never cancelled so every merged commit gets a full result.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
